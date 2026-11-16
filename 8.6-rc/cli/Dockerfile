@@ -3,7 +3,7 @@
 #
 # PLEASE DO NOT EDIT IT DIRECTLY.
 #
-FROM php:8.6.0RC5-cli
+FROM php:8.6.0RC7-cli
 
 RUN set -eux; \
     \
