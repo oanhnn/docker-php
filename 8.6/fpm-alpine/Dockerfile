@@ -3,7 +3,7 @@
 #
 # PLEASE DO NOT EDIT IT DIRECTLY.
 #
-FROM php:8.4.28RC1-zts-alpine
+FROM php:8.6.0-fpm-alpine
 
 RUN set -eux; \
     \

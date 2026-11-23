@@ -3,7 +3,7 @@
 #
 # PLEASE DO NOT EDIT IT DIRECTLY.
 #
-FROM php:8.2.35-cli-alpine
+FROM php:8.2.36-cli-alpine
 
 RUN set -eux; \
     \

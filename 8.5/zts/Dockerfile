@@ -3,7 +3,7 @@
 #
 # PLEASE DO NOT EDIT IT DIRECTLY.
 #
-FROM php:8.5.12-zts
+FROM php:8.5.13-zts
 
 RUN set -eux; \
     \

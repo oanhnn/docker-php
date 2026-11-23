@@ -3,7 +3,7 @@
 #
 # PLEASE DO NOT EDIT IT DIRECTLY.
 #
-FROM php:8.4.28RC1-apache
+FROM php:8.6.0-apache
 
 RUN set -eux; \
     \
